@@ -38,7 +38,7 @@
 ## Groq LLM Calls
 - Client: from groq import Groq
 - Init: Groq(api_key=GROQ_API_KEY)
-- Model: llama-3.3-70b-versatile
+- Model: openai/gpt-oss-120b (llama-3.3-70b-versatile was retired by Groq, Dec 2026)
 - Usage: client.chat.completions.create(model, messages)
 - Always include system prompt defining the clinical assistant role
 - Max tokens: 1024 for chat responses

@@ -1,5 +1,5 @@
 """
-RAG Chat — clinical trial Q&A powered by Qdrant + Groq Llama 3.3 70B.
+RAG Chat — clinical trial Q&A powered by Qdrant + Groq GPT-OSS 120B.
 Supports optional PDF upload for session-scoped document search.
 
 render_chat_panel() renders a compact floating panel (used by main.py).

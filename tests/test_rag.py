@@ -122,7 +122,7 @@ class TestGenerate:
 
         call_args = client.chat.completions.create.call_args
         model = call_args.kwargs.get("model") or call_args.args[0]
-        assert model == "llama-3.3-70b-versatile"
+        assert model == "openai/gpt-oss-120b"
 
     def test_uses_low_temperature(self):
         client = MagicMock()

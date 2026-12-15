@@ -27,7 +27,7 @@ ClinicalTrials.gov API
       └─────────────────┘
         ↓
    [RAG LAYER]
-   Groq Llama 3.3 70B
+   Groq GPT-OSS 120B
         ↓
    Streamlit App
    ├── Dashboard Tab
@@ -105,7 +105,7 @@ CREATE TABLE fact_trials (
 - **Qdrant over ChromaDB**: cloud persistence, no local storage,
   open source and self-hostable (important for clinical data privacy)
 - **Groq over OpenAI**: free tier, no billing risk on public demo,
-  Llama 3.3 70B is sufficiently capable for clinical Q&A
+  GPT-OSS 120B is sufficiently capable for clinical Q&A
 - **Medallion over flat ETL**: mirrors production data engineering
   standards, each layer is independently testable and auditable
 - **HuggingFace all-MiniLM-L6-v2**: lightweight (90MB), no auth

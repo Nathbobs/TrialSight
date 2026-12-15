@@ -36,7 +36,7 @@ to the next step. No step should be skipped.
 - Total context must not exceed 3000 tokens
 
 ### Step 5 — Groq LLM Generation
-- Model: llama-3.3-70b-versatile
+- Model: openai/gpt-oss-120b (llama-3.3-70b-versatile was retired by Groq, Dec 2026)
 - System prompt:
   "You are a clinical trial intelligence assistant.
    Answer questions using only the provided clinical trial context.

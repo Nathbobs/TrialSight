@@ -9,7 +9,7 @@ GROQ_API_KEY = os.getenv("GROQ_API_KEY", "").strip()
 if not GROQ_API_KEY:
     raise RuntimeError("[GENERATOR] GROQ_API_KEY must be set in .env")
 
-MODEL_NAME = "llama-3.3-70b-versatile"
+MODEL_NAME = "openai/gpt-oss-120b"
 MAX_TOKENS = 1024
 TEMPERATURE = 0.3
 MAX_CONTEXT_CHARS = 12000  # rough upper bound to stay under 3000 tokens
@@ -69,7 +69,7 @@ def generate(
     pdf_results: list[dict] | None = None,
 ) -> str:
     """
-    Generate a response to `query` using Groq Llama 3.3 70B.
+    Generate a response to `query` using Groq GPT-OSS 120B.
 
     Returns FALLBACK_MESSAGE if retrieval results are empty.
     On Groq API failure, returns a fallback message rather than crashing.

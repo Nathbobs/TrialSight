@@ -18,7 +18,7 @@ End-to-end clinical trial data intelligence platform. Fetches real trial data fr
 | Storage | Supabase PostgreSQL (managed) |
 | Vector DB | Qdrant Cloud |
 | Embeddings | sentence-transformers/all-MiniLM-L6-v2 (384 dims) |
-| LLM | Groq Llama 3.3 70B Versatile |
+| LLM | Groq `openai/gpt-oss-120b` (switched from Llama 3.3 70B after Groq retired it, Dec 2026) |
 | App | Streamlit |
 | PDF parsing | pdfplumber |
 

@@ -25,7 +25,7 @@ with st.sidebar:
     st.markdown("## 🔬 TrialSight")
     st.markdown(
         "Clinical trial data intelligence platform powered by "
-        "ClinicalTrials.gov, Qdrant, and Groq Llama 3.3."
+        "ClinicalTrials.gov, Qdrant, and Groq GPT-OSS 120B."
     )
     st.divider()
     st.markdown(
@@ -33,7 +33,7 @@ with st.sidebar:
         "- Bronze → Silver → Gold ETL\n"
         "- Supabase PostgreSQL\n"
         "- Qdrant vector search\n"
-        "- Groq Llama 3.3 70B RAG\n"
+        "- Groq GPT-OSS 120B RAG\n"
     )
     st.divider()
     st.caption("Data from ClinicalTrials.gov · Not medical advice")
